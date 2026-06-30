@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0229/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0229/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清司命茅真君修行指迷訣
+  date: '2015-08-29 00:54:44.883037'
+  source:
+    repository: kanripo
+    path: KR5c0229
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0229_000-HFL.yaml, hash: 'sha256:170138c07cc57993f8f8831eb2b6d9016257e3a3c3be875b8bbf59ec0c49c482'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0229_000-HFL.markers.yaml, hash: 'sha256:26727a1c7ef605b216921bde24bf132261119f93016580254b11b38c8485edcd'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0229_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1760
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f55fd8bb5c6bf57c3c1510140f3304f7158ddad1d2b9567c8e95d705a6a6d85a
